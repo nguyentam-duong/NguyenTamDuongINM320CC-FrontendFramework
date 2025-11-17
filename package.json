@@ -1,0 +1,12 @@
+{
+  "name": "dashboard-kit-overview",
+  "version": "1.0.0",
+  "description": "Overview page built with Bootstrap and lite-server (for demo/assignment)",
+  "main": "index.html",
+  "scripts": {
+    "start": "lite-server --port 3000"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}

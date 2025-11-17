@@ -1,0 +1,189 @@
+
+/* Compiled CSS (from scss/style.scss) - simplified for demo */
+/* ===========================
+   Global Styles
+=========================== */
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f7f8fb;
+  color: #111827;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===========================
+   Sidebar
+=========================== */
+.sidebar {
+  background: #2f3b47;
+  min-height: 100vh;
+  color: #fff;
+}
+
+.sidebar .brand-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: #3366ff;
+  border-radius: 50%;
+}
+
+.sidebar .nav-link {
+  color: #a7b0ba;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: all 0.15s ease;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  background: #3e4f66;
+  color: #fff;
+}
+
+/* ===========================
+   Header
+=========================== */
+.header-area {
+  background: transparent;
+  padding: 0.5rem 0;
+}
+
+.header-avatar {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(16, 24, 40, 0.06);
+}
+
+.notify-dot {
+  width: 9px;
+  height: 9px;
+}
+
+/* ===========================
+   Stats Cards
+=========================== */
+.stats-card {
+  background: #fff;
+  border: 1px solid #e6eaf2;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.stats-card.active {
+  border-color: #3366ff;
+  box-shadow: 0 6px 20px rgba(51, 102, 255, 0.08);
+}
+
+.card.border-primary {
+  border-color: #2a57ff;
+}
+
+/* ===========================
+   Lists & Misc
+=========================== */
+.list-group-item {
+  border: none;
+  padding: 0.8rem 0;
+  background: transparent;
+}
+
+.vr {
+  height: 28px;
+  width: 1px;
+  background: rgba(0, 0, 0, 0.06);
+  margin: 0 10px;
+}
+
+/* Trend Stats Panel */
+.trend-stats {
+  background: #fff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.trend-item {
+  padding: 1rem 0;
+  border-bottom: 1px solid #f0f1f5;
+}
+
+.trend-item.last {
+  border-bottom: none;
+}
+
+.trend-label {
+  font-size: 0.875rem;
+  color: #8a8f9c;
+  margin-bottom: 0.25rem;
+}
+
+.trend-value {
+  font-size: 1.5rem;
+  color: #1e1f26;
+  font-weight: 600;
+  margin: 0;
+}
+/* ===========================
+   Stats Summary (Right Panel)
+=========================== */
+.trend-stats {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  background: #fff;
+  border-left: 1px solid #e6eaf2;
+  padding: 1.5rem 1rem;
+  border-radius: 0 10px 10px 0;
+}
+
+.trend-stats-item {
+  text-align: center;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.trend-stats-item:last-child {
+  border-bottom: none;
+}
+
+.trend-stats-item small {
+  display: block;
+  font-size: 0.9rem;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.trend-stats-item h5 {
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin: 0.2rem 0 0;
+  color: #111827;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .trend-stats {
+    border-left: none;
+    border-top: 1px solid #e6eaf2;
+    border-radius: 0 0 10px 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .trend-stats-item {
+    flex: 1 1 45%;
+    border-bottom: none;
+    border-right: 1px solid #f0f2f5;
+    padding: 1rem 0;
+  }
+
+  .trend-stats-item:last-child {
+    border-right: none;
+  }
+}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard Kit - Overview</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <div class="d-flex">
+
+    <!-- Sidebar -->
+    <nav id="sidebar" class="sidebar bg-dark text-white p-3">
+      <div class="d-flex align-items-center gap-2 mb-4">
+        <span class="brand-dot"></span>
+        <h5 class="mb-0">Dashboard Kit</h5>
+      </div>
+
+      <!-- Navigation -->
+      <ul class="nav flex-column">
+        <li class="nav-item"><a class="nav-link active" href="#"><i class="bi bi-house-door me-2"></i>Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-ticket-perforated me-2"></i>Tickets</a></li>
+        <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-lightbulb me-2"></i>Ideas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-people me-2"></i>Contacts</a></li>
+        <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-person-badge me-2"></i>Agents</a></li>
+        <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-file-earmark-text me-2"></i>Articles</a></li>
+      </ul>
+
+      <div class="mt-4">
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-gear me-2"></i>Settings</a></li>
+          <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-credit-card me-2"></i>Subscription</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow-1 p-4">
+
+      <!-- Mobile Toggler -->
+      <button id="menuToggle" class="btn btn-outline-primary d-md-none mb-3">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <!-- Header -->
+      <header class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-semibold mb-0">Overview</h2>
+
+        <div class="d-flex align-items-center gap-3">
+          <i class="bi bi-search text-secondary fs-5"></i>
+
+          <div class="position-relative">
+            <i class="bi bi-bell text-secondary fs-5"></i>
+            <span class="notify-dot"></span>
+          </div>
+
+          <div class="vr"></div>
+
+          <span class="fw-semibold small">James Ferdinand</span>
+          <img src="./img/avatar.jpg" alt="User avatar" class="rounded-circle header-avatar">
+        </div>
+      </header>
+
+      <!-- Stats -->
+      <section class="row g-3 text-center mb-4">
+        <div class="col-6 col-md-3">
+          <div class="stats-card">
+            <h6 class="text-muted">Unresolved</h6>
+            <h2>60</h2>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="stats-card active">
+            <h6 class="text-primary">Overdue</h6>
+            <h2 class="text-primary">16</h2>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="stats-card">
+            <h6 class="text-muted">Open</h6>
+            <h2>43</h2>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="stats-card">
+            <h6 class="text-muted">On Hold</h6>
+            <h2>64</h2>
+          </div>
+        </div>
+      </section>
+
+      <!-- Today's Trends -->
+      <section class="card border-primary border-2 mb-4">
+        <div class="card-body">
+          <div class="row">
+            <!-- Chart Section -->
+            <div class="col-lg-8">
+              <div class="d-flex justify-content-between mb-2">
+                <h5>Today's trends</h5>
+                <small class="text-muted">as of 25 May 2019, 09:41 PM</small>
+              </div>
+
+              <img src="./img/trends-graph.png" class="img-fluid" alt="Trends Graph">
+
+              <div class="d-flex align-items-center mt-3">
+                <span class="legend-dot bg-primary me-2"></span> Today
+                <span class="legend-dot bg-secondary ms-4 me-2"></span> Yesterday
+              </div>
+            </div>
+
+            <!-- Trend Stats -->
+            <div class="col-lg-4 border-start ps-4">
+              <div class="trend-stats text-center">
+                <p>Resolved</p><h4>449</h4>
+                <p>Received</p><h4>426</h4>
+                <p>Avg first response time</p><h4>33m</h4>
+                <p>Avg response time</p><h4>3h 8m</h4>
+                <p>Resolution within SLA</p><h4>94%</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Section -->
+      <section class="row g-3 mb-4">
+        <!-- Unresolved Tickets -->
+        <div class="col-lg-8">
+          <div class="card p-3">
+            <div class="d-flex justify-content-between mb-2">
+              <h6>Unresolved Tickets</h6>
+              <a href="#" class="small text-primary fw-semibold">View details</a>
+            </div>
+            <p class="text-muted small mb-2">Group: Support</p>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item d-flex justify-content-between">Waiting on Feature Request <span>4238</span></li>
+              <li class="list-group-item d-flex justify-content-between">Awaiting Customer Response <span>1005</span></li>
+              <li class="list-group-item d-flex justify-content-between">Awaiting Developer Fix <span>914</span></li>
+              <li class="list-group-item d-flex justify-content-between">Pending <span>281</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Tasks -->
+        <div class="col-lg-4">
+          <div class="card p-3">
+            <div class="d-flex justify-content-between mb-2">
+              <h6>Tasks</h6>
+              <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#addTaskModal"><i class="bi bi-plus-lg"></i></button>
+            </div>
+            <p class="text-muted small mb-2">Today</p>
+
+            <form>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" id="task1">
+                <label class="form-check-label" for="task1">Finish ticket update <span class="badge bg-warning text-dark">URGENT</span></label>
+              </div>
+
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" id="task2">
+                <label class="form-check-label" for="task2">Create new ticket example <span class="badge bg-success">NEW</span></label>
+              </div>
+
+              <div class="form-check">
+                <input class="form-check-input" checked type="checkbox" id="task3">
+                <label class="form-check-label" for="task3">Update ticket report <span class="badge bg-secondary">DEFAULT</span></label>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Add Task Modal -->
+  <div class="modal fade" id="addTaskModal" tabindex="-1">
+    <div class="modal-dialog modal-sm modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Add Task</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <form id="addTaskForm">
+            <label class="form-label">Task</label>
+            <input type="text" class="form-control mb-3" required>
+            <label class="form-label">Priority</label>
+            <select class="form-select">
+              <option>Normal</option>
+              <option>Urgent</option>
+              <option>Low</option>
+            </select>
+          </form>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button class="btn btn-primary" id="saveTaskBtn">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./js/main.js"></script>
+
+</body>
+</html>
